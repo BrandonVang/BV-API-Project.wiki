@@ -4,7 +4,7 @@
 While during my project, there wasn't anything that I struggled with other than making some of the endpoints for Spots. Some of the endpoints for the spots section had us get attributes from different tables and make them appear in the response results which was causing me a few blockers
 
 
-#Is there any code logic or syntax that you're proud of? Is there any code that works, but could use improvement? Explain why.
+# Is there any code logic or syntax that you're proud of? Is there any code that works, but could use improvement? Explain why.
 
 I think I'm proud of just being able to create all the endpoints within a short amount of time and completing the project. I believe that there is a lot of refactoring and improvement that can be done with my code, as I was rushing to just get the result response instead of worrying about efficiency.
 
