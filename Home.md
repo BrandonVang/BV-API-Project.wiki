@@ -1,5 +1,5 @@
 
-# - Was there something that you struggled with and had to come up with a creative solution for?
+# Was there something that you struggled with and had to come up with a creative solution for?
 
 While during my project, there wasn't anything that I struggled with other than making some of the endpoints for Spots. Some of the endpoints for the spots section had us get attributes from different tables and make them appear in the response results which was causing me a few blockers
 
